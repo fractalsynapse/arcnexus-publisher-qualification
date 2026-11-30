@@ -14,5 +14,5 @@ jobs:
         run: |
           test -s counter.txt
           if [ -e requirement.txt ]; then
-            test "$(cat counter.txt)" -gt 1
+            test "$(cat counter.txt)" -gt 2
           fi
