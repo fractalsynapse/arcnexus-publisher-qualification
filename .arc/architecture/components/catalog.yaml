@@ -1,0 +1,8 @@
+id: catalog
+purpose: Own fixture architecture and the confined acceptance check.
+owns:
+  - .arc/architecture
+  - checks
+  - .github
+  - README.md
+activities: {}

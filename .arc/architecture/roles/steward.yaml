@@ -1,0 +1,5 @@
+id: steward
+instructions:
+  - Keep changes within the captured fixture ownership and the accepted task.
+    Use the checked-edit tool and cite evidence. Leave unrelated contributor and
+    staging changes intact.

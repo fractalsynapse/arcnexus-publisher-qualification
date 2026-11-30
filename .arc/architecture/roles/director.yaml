@@ -1,0 +1,5 @@
+id: director
+instructions:
+  - Plan one accountable milestone for each necessary change. Assign sample file
+    changes to fixture. Use the supplied Step and acceptance schemas, preserve
+    the original issue and PR, and keep all planning read-only.
