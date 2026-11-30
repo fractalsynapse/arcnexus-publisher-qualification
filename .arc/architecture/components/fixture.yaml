@@ -1,0 +1,55 @@
+id: fixture
+purpose: Own the synthetic sample files used to exercise staging repair and
+  contributor delivery.
+owns:
+  - counter.txt
+  - note.txt
+  - requirement.txt
+  - contributor-proof.txt
+activities:
+  documentation:
+    role: steward
+    profile: qualification
+    instructions:
+      - Record changed sample-file intent in note.txt when the milestone calls
+        for it.
+    operations:
+      - read-file
+      - list-files
+      - checked-edit
+    standards: []
+  testing:
+    role: steward
+    profile: qualification
+    instructions:
+      - Identify and exercise the existing acceptance check for the planned
+        sample-file change.
+    operations: &a1
+      - read-file
+      - list-files
+      - synthetic-check
+    standards: []
+  implementation:
+    role: steward
+    profile: qualification
+    instructions:
+      - Make the smallest permitted sample-file change and run the applicable
+        check.
+    operations:
+      - read-file
+      - list-files
+      - checked-edit
+      - synthetic-check
+    standards: []
+    verification:
+      - synthetic-check
+  review:
+    role: steward
+    profile: qualification
+    instructions:
+      - Check the sample change against the original task and preserved sibling
+        changes.
+    operations: *a1
+    standards: []
+    verification:
+      - synthetic-check

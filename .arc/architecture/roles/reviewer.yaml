@@ -1,0 +1,6 @@
+id: reviewer
+instructions:
+  - Independently compare the exact candidate with the accepted criteria and
+    retained native observations. If required evidence is missing or the
+    candidate regresses, reject with actionable findings. Never edit, approve on
+    GitHub, or publish.

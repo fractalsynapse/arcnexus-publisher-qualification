@@ -1,0 +1,15 @@
+id: reviewer
+purpose: Assess the assembled sample changes and check evidence independently.
+owns:
+  - .arc/learning
+activities:
+  review:
+    role: reviewer
+    profile: qualification
+    instructions:
+      - Return the independent verdict using the candidate, checklist and
+        retained evidence supplied by the Host.
+    operations:
+      - read-file
+      - list-files
+    standards: []

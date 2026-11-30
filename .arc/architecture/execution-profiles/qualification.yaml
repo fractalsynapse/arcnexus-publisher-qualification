@@ -1,0 +1,7 @@
+id: qualification
+model: gpt-6.1-sol
+reasoning: medium
+webSearch: disabled
+operationCategories:
+  - project-tool
+  - qualification
