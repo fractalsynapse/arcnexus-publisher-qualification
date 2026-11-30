@@ -1,0 +1,18 @@
+name: Synthetic qualification
+on:
+  pull_request:
+    branches: [staging]
+  push:
+    branches: [staging]
+jobs:
+  check:
+    name: synthetic-check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify the sample files
+        run: |
+          test -s counter.txt
+          if [ -e requirement.txt ]; then
+            test "$(cat counter.txt)" -gt 1
+          fi
