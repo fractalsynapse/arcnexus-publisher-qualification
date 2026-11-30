@@ -1,1 +1,2 @@
 Synthetic contributor provenance check.
+Checked repair preserved the contributor commit.
