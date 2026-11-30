@@ -1,0 +1,21 @@
+id: publisher-qualification
+remote: https://github.com/fractalsynapse/arcnexus-publisher-qualification.git
+knowledgeRoot: .arc
+contractRegistry: .arc/architecture/contracts.yaml
+planTemplate: .arc/architecture/plan-template.md
+bindings: .git/bindings.yaml
+director:
+  component: direction
+  activity: planning
+verifier:
+  component: reviewer
+  activity: review
+delivery:
+  baseBranch: staging
+  protectedBranch: main
+  requiredGates: []
+checks:
+  acceptance:
+    - synthetic-check
+  staging:
+    - synthetic-check

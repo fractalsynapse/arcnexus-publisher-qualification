@@ -1,0 +1,5 @@
+id: read-file
+purpose: Read a file in the captured qualification checkout.
+kind: tool
+category: project-tool
+tool: read

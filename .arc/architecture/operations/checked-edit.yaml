@@ -1,0 +1,5 @@
+id: checked-edit
+purpose: Apply a preimage-checked update inside the fixture steward ownership.
+kind: tool
+category: project-tool
+tool: edit

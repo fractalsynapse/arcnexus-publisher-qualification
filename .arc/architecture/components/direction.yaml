@@ -1,0 +1,15 @@
+id: direction
+purpose: Plan and reroute work for the synthetic publisher qualification.
+owns:
+  - .arc/plans
+activities:
+  planning:
+    role: director
+    profile: qualification
+    instructions:
+      - Plan the accepted synthetic task using the captured catalog and current
+        staging evidence.
+    operations:
+      - read-file
+      - list-files
+    standards: []

@@ -1,0 +1,5 @@
+id: list-files
+purpose: List paths in the captured qualification checkout.
+kind: tool
+category: project-tool
+tool: list
